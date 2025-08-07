@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap Utilities & Layout Challenge</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <p class="bi bi-bootstrap-fill me-2">Bootstrap 5</p>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+                <button class="btn btn-outline-light ms-lg-3">Sign Up</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section d-flex align-items-center text-white">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h1 class="display-4 fw-bold mb-4">Learning Bootstrap Utility and Layout</h1>
+                    <p class="lead mb-5">Lorem ipsum dolor, sit amet consectetur adipisicing.</p>
+                    <div class="d-flex gap-3 justify-content-center">
+                        <a href="#features" class="btn btn-primary btn-lg px-4">Learn More</a>
+                        <a href="#contact" class="btn btn-outline-light btn-lg px-4">Contact Us</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-5 bg-light">
+        <div class="container py-5">
+            <div class="row mb-5 text-center">
+                <div class="col">
+                    <h2 class="fw-bold">Key Features</h2>
+                    <p class="text-muted">Explore what makes Bootstrap utilities powerful</p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4">
+                        <div class="feature-icon text-primary mb-3">
+                            <i class="bi bi-grid"></i>
+                        </div>
+                        <h5 class="card-title">Responsive Grid</h5>
+                        <p class="card-text text-muted">A responsive grid is a layout system that automatically adjusts
+                            elements based on their screen size using rows and columns a grid has 12 columns</p>
+                        <span class="badge bg-primary bg-opacity-10 text-primary">.row .col-*</span>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4">
+                        <div class="feature-icon text-danger mb-3">
+                            <i class="bi bi-bounding-box"></i>
+                        </div>
+                        <h5 class="card-title">Spacing Utilities</h5>
+                        <p class="card-text text-muted">Spacing utilities in bootstrap are classes used to add margin or
+                            padding to elements easily.</p>
+                        <span class="badge bg-danger bg-opacity-10 text-danger">.m-* .p-*</span>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4">
+                        <div class="feature-icon text-success mb-3">
+                            <i class="bi bi-type"></i>
+                        </div>
+                        <h5 class="card-title">Typography</h5>
+                        <p class="card-text text-muted">Typography in bootstrap refers to the styling text elements to
+                            improve readability and visual hierarchy.</p>
+                        <span class="badge bg-success bg-opacity-10 text-success">.text-* .fs-*</span>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="card h-100 border-0 shadow-sm text-center p-4">
+                        <div class="feature-icon text-warning mb-3">
+                            <i class="bi bi-border-all"></i>
+                        </div>
+                        <h5 class="card-title">Flexbox Utilities</h5>
+                        <p class="card-text text-muted">Flexbox Utilities in bootstrap helps us to align and position
+                            elements easily using CSS Flexbox model.</p>
+                        <span class="badge bg-warning bg-opacity-10 text-warning">.d-flex .justify-*</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-5">
+        <div class="container py-5">
+            <div class="row justify-content-center text-center mb-5">
+                <div class="col-lg-8">
+                    <h2 class="fw-bold">Simple Pricing</h2>
+                    <p class="text-muted">Choose the plan that fits your needs</p>
+                </div>
+            </div>
+
+
+            <div class="row g-4 justify-content-center">
+                <!-- Starter -->
+                <div class="col-md-5 col-lg-4">
+                    <div class="card border-primary h-100">
+                        <div class="card-header bg-primary text-white text-center py-3">
+                            <h5 class="mb-0">Starter</h5>
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h3 class="card-title">$9.99</h3>
+                            <p class="text-muted mb-4">per month</p>
+                            <ul class="list-unstyled mb-4">
+                                <li><i class="bi bi-check text-primary me-2"></i>Basic utilities</li>
+                                <li><i class="bi bi-check text-primary me-2"></i>Grid system</li>
+                                <li><i class="bi bi-x text-muted me-2"></i>Advanced components</li>
+                                <li><i class="bi bi-x text-muted me-2"></i>Priority support</li>
+                            </ul>
+                            <button class="btn btn-outline-primary w-100">Get Started</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Professional -->
+                <div class="col-md-5 col-lg-4">
+                    <div class="card border-success h-100 shadow-lg">
+                        <div class="card-header bg-success text-white text-center py-3">
+                            <h5 class="mb-0">Professional</h5>
+                            <span class="badge bg-white text-success mt-2">Most Popular</span>
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h3 class="card-title">$19.99</h3>
+                            <p class="text-muted mb-4">per month</p>
+                            <ul class="list-unstyled mb-4">
+                                <li><i class="bi bi-check text-success me-2"></i>All utilities</li>
+                                <li><i class="bi bi-check text-success me-2"></i>Advanced grid</li>
+                                <li><i class="bi bi-check text-success me-2"></i>All components</li>
+                                <li><i class="bi bi-x text-muted me-2"></i>Priority support</li>
+                            </ul>
+                            <button class="btn btn-success w-100">Get Started</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Enterprise -->
+                <div class="col-md-5 col-lg-4">
+                    <div class="card border-warning h-100">
+                        <div class="card-header bg-warning text-white text-center py-3">
+                            <h5 class="mb-0">Enterprise</h5>
+                        </div>
+                        <div class="card-body text-center p-4">
+                            <h3 class="card-title">$29.99</h3>
+                            <p class="text-muted mb-4">per month</p>
+                            <ul class="list-unstyled mb-4">
+                                <li><i class="bi bi-check text-warning me-2"></i>All utilities</li>
+                                <li><i class="bi bi-check text-warning me-2"></i>Advanced grid</li>
+                                <li><i class="bi bi-check text-warning me-2"></i>All components</li>
+                                <li><i class="bi bi-check text-warning me-2"></i>Priority support</li>
+                            </ul>
+                            <button class="btn btn-outline-warning w-100">Get Started</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- Footer -->
+    <footer class="py-4 bg-black text-white-50">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0">© 2025 Bootstrap 5. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end mt-3 mt-md-0">
+                    <a href="#" class="text-white-50 me-3"><i class="bi bi-facebook"></i></a>
+                    <a href="#" class="text-white-50 me-3"><i class="bi bi-twitter"></i></a>
+                    <a href="#" class="text-white-50 me-3"><i class="bi bi-instagram"></i></a>
+                    <a href="#" class="text-white-50"><i class="bi bi-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="/bootstrap-5.3.7-dist/js/bootstrap.js"></script>
+</body>
+
+</html>

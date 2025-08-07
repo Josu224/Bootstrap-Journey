@@ -1,0 +1,9 @@
+.hero-section {
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("https://via.placeholder.com/1920x600") center/cover no-repeat;
+  min-height: 60vh;
+}
+
+.feature-icon {
+  font-size: 2.5rem;
+}
